@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Anchor build artifacts
+target/
+.anchor/
+
+# Local tool settings
+.claude/
+
+# Keypair files — NEVER commit private keys
+*keypair*.json
+
+# Environment
+.env
+
+# OS
+.DS_Store
+
+# Test artifacts
+test-ledger/
